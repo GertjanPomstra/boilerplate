@@ -1,0 +1,155 @@
+{
+  "actions": {
+    "cancel": "Cancel",
+    "copyEmail": "Copy Email",
+    "editProfile": "Edit profile",
+    "register": "Register",
+    "saveChanges": "Save changes",
+    "sendResetLink": "Send reset link",
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  },
+  "admin": {
+    "collapseSidebar": "Collapse sidebar",
+    "controlPanel": "Admin Control Panel",
+    "dashboard": {
+      "title": "Admin Dashboard"
+    },
+    "expandSidebar": "Expand sidebar",
+    "navigation": {
+      "userManagement": "User Management"
+    },
+    "search": {
+      "noResults": "No results match your search",
+      "userPlaceholder": "Search for a user"
+    },
+    "users": {
+      "roleUpdated": "Role of {{user}} updated to {{role}}",
+      "userManagement": "User Management",
+      "userManagementDescription": "Manage user roles, permissions, and team collaboration."
+    }
+  },
+  "authentication": {
+    "forgotPassword": {
+      "emailSent": "A reset link has been sent, if an account exists for the entered email address: {{email}}",
+      "error": "Failed to send reset email. Please try again.",
+      "instructions": "Enter your email address below and we'll send you a link to reset your password.",
+      "invalidEmail": "Please enter a valid email address",
+      "success": "Reset email sent successfully",
+      "title": "Forgot Password",
+      "userNotFound": "No account found with this email address"
+    },
+    "register": {
+      "description": "Create a new account",
+      "passwordRequirements": "Password must contain at least 8 characters.",
+      "signInWithYourNewAccount": "Please sign in with your new account",
+      "success": "Registration successful",
+      "title": "Register",
+      "userAlreadyExists": "This user already exists"
+    },
+    "signin": {
+      "description": "Sign in to your account",
+      "failed": "Oh no! Something didn't go that well.",
+      "forgotPassword": "Forgot password",
+      "invalidEmailOrPassword": "Invalid email or password.",
+      "success": "Success",
+      "title": "Sign in",
+      "tooManyRequests": "Too many requests. Please try again in a minute.",
+      "unknownError": "Unknown sign in error:",
+      "withGoogle": "Sign in with Google",
+      "youHaveBeenSignedInSuccessfully": "You have been signed in successfully."
+    }
+  },
+  "form": {
+    "labels": {
+      "confirmPassword": "Confirm password",
+      "email": "Email",
+      "password": "Password"
+    },
+    "placeholders": {
+      "email": "john@doe.com",
+      "enterPassword": "Enter password"
+    },
+    "validation": {
+      "emailInvalid": "Please check your email format",
+      "emailRequired": "Please enter your email address",
+      "passwordMustBeStrong": "Password must contain at least a lowercase, a uppercase, a number and a special character",
+      "passwordRequired": "Please enter your password",
+      "passwordTooShort": "Please use at least 8 characters",
+      "passwordsMismatch": "Please make sure both passwords match"
+    }
+  },
+  "header": {
+    "avatar": {
+      "emailCopied": "Email copied",
+      "profileSettings": "Profile Settings"
+    }
+  },
+  "home": {
+    "getStartedPrompt": "Sign in to manage your sorting operations in the cloud.",
+    "projectSummary": "A Next.js and Firebase starter with authentication, user roles and an admin panel.",
+    "welcomeBack": "Welcome back"
+  },
+  "inputSelect": {
+    "items": {
+      "value": "value"
+    },
+    "noResults": "No {{item}} found.",
+    "search": "Search {{item}}..."
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "title": "Navigation"
+  },
+  "notifications": {
+    "errorSendingResetEmail": "Error sending reset email",
+    "profileUpdatedSuccessfully": "Profile updated successfully"
+  },
+  "page": {
+    "dashboard": {
+      "placeholder": "This is a placeholder page for signed in users. Replace it with your own content.",
+      "title": "Dashboard"
+    }
+  },
+  "profile": {
+    "changePassword": "Change password",
+    "checkYourEmail": "Check your email for a link to set a new password.",
+    "error": "Error",
+    "manageYourAccount": "Manage your account",
+    "passwordResetEmailSent": "Password reset email sent",
+    "userProfile": "Profile"
+  },
+  "roles": {
+    "admin": "Admin",
+    "user": "User"
+  },
+  "user": {
+    "account": "Account",
+    "accountCreated": "Account created",
+    "accountInformation": "Account information",
+    "displayName": "Display name",
+    "email": "Email",
+    "lastSignIn": "Last sign in",
+    "personalInformation": "Personal information",
+    "role": "Role",
+    "userRole": "User role"
+  },
+  "users": {
+    "actions": "Actions",
+    "displayName": "Display Name",
+    "editUser": "Edit user",
+    "email": "Email",
+    "loadingUsers": "Loading users...",
+    "noUsers": "No users found",
+    "role": "Role"
+  },
+  "register": {
+    "accountCreatedSuccessfully": "Your account was created successfully.",
+    "failed": "Registration failed",
+    "invalidEmail": "The email address is invalid.",
+    "passwordTooWeak": "The password is too weak.",
+    "success": "Registration successful",
+    "unknownError": "Something went wrong.",
+    "userAlreadyExists": "An account with this email already exists."
+  }
+}

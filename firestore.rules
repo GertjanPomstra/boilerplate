@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    match /users/{uid} {
+      // Admins can read all profiles, users can only read their own.
+      allow read: if isAdmin() || (request.auth != null && request.auth.uid == uid);
+
+      // Users can create their own profile, but only with the "user" role.
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.role == 'user';
+
+      // Users can update their own profile, but not their role. Admins can update anything.
+      allow update: if isAdmin()
+        || (request.auth != null
+          && request.auth.uid == uid
+          && request.resource.data.role == resource.data.role);
+
+      allow delete: if false;
+    }
+  }
+}

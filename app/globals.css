@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+@theme {
+  --breakpoint-xxs: 24rem;
+  --breakpoint-xs: 32rem;
+
+  --color-brand-secondary: #008ebb;
+  --color-brand-secondary-100: #ccf3ff;
+  --color-brand-secondary-200: #94e6ff;
+  --color-brand-secondary-300: #5cd9ff;
+  --color-brand-secondary-400: #24ccff;
+  --color-brand-secondary-500: #00b8f0;
+  --color-brand-secondary-600: #008ebb;
+  --color-brand-secondary-700: #006d8f;
+  --color-brand-secondary-800: #004a61;
+  --color-brand-secondary-900: #002733;
+  --color-brand-primary: #d68e3d;
+  --color-brand-primary-100: #f6e7d5;
+  --color-brand-primary-200: #eed1af;
+  --color-brand-primary-300: #e6bb89;
+  --color-brand-primary-400: #dea563;
+  --color-brand-primary-500: #d68e3d;
+  --color-brand-primary-600: #b57226;
+  --color-brand-primary-700: #87551c;
+  --color-brand-primary-800: #583813;
+  --color-brand-primary-900: #2a1b09;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+
+  /* Force light mode for elements with .light class */
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  main {
+    @apply relative flex min-h-screen flex-col items-center justify-center px-6 py-24;
+  }
+}
+
+@layer components {
+  .no-arrows::-webkit-outer-spin-button,
+  .no-arrows::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .no-arrows {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer utilities {
+  .custom thead {
+    @apply bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-200;
+  }
+
+  .custom th {
+    @apply font-semibold text-left border-b border-gray-300 dark:border-gray-700 text-gray-800 dark:text-gray-100;
+  }
+
+  .custom td {
+    @apply border-b border-gray-200 dark:border-gray-700 text-gray-800 dark:text-gray-100;
+  }
+
+  .custom tr:nth-child(even) {
+    @apply bg-gray-50 dark:bg-gray-700;
+  }
+
+  tr.accent {
+    @apply bg-gray-100 dark:bg-gray-700/50 border-b border-gray-100 dark:border-gray-700/50;
+  }
+
+  tr.accent th,
+  tr.accent td {
+    @apply border-b border-gray-100 dark:border-gray-700/50;
+  }
+
+  .custom tr.accent {
+    @apply font-bold;
+  }
+
+  .py28 th {
+    @apply px-4 py-[5.5px];
+  }
+  .py34 th {
+    @apply px-4 py-[8.5px];
+  }
+  .py40 th {
+    @apply px-4 py-[11.5px];
+  }
+
+  .py28 td {
+    @apply px-4 py-[3.5px];
+  }
+  .py30 td {
+    @apply px-4 py-[4.5px];
+  }
+  .py33 td {
+    @apply px-4 py-[6px];
+  }
+  .py36 td {
+    @apply px-4 py-[7.5px];
+  }
+}
+
+.loading-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rdp-root.rdp-root {
+  --rdp-accent-color: var(--color-brand-primary);
+}

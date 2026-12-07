@@ -1,0 +1,4 @@
+export const COOKIE = {
+  THEME: "BOILERPLATE_THEME",
+  LOCALE: "BOILERPLATE_LOCALE",
+} as const;

@@ -1,0 +1,155 @@
+{
+  "actions": {
+    "cancel": "Annuleren",
+    "copyEmail": "Email kopiëren",
+    "editProfile": "Profiel bewerken",
+    "register": "Registreren",
+    "saveChanges": "Wijzigingen opslaan",
+    "sendResetLink": "Resetlink versturen",
+    "signIn": "Inloggen",
+    "signOut": "Uitloggen"
+  },
+  "admin": {
+    "collapseSidebar": "Zijbalk inklappen",
+    "controlPanel": "Admin Controlepaneel",
+    "dashboard": {
+      "title": "Admin Dashboard"
+    },
+    "expandSidebar": "Zijbalk uitklappen",
+    "navigation": {
+      "userManagement": "Gebruikersbeheer"
+    },
+    "search": {
+      "noResults": "Geen resultaten voor je zoekopdracht",
+      "userPlaceholder": "Zoek naar een gebruiker"
+    },
+    "users": {
+      "roleUpdated": "Rol van {{user}} gewijzigd naar {{role}}",
+      "userManagement": "Gebruikersbeheer",
+      "userManagementDescription": "Beheer gebruikersrollen, rechten en team samenwerking."
+    }
+  },
+  "authentication": {
+    "forgotPassword": {
+      "emailSent": "Een email met een resetlink is verzonden, als er een account bestaat voor het ingevoerde e-mailadres: {{email}}",
+      "error": "Het verzenden van de reset e-mail is mislukt. Probeer het opnieuw.",
+      "instructions": "Vul hieronder uw e-mailadres in en wij sturen u een link om uw wachtwoord opnieuw in te stellen.",
+      "invalidEmail": "Voer alstublieft een geldig emailadres in",
+      "success": "Reset email succesvol verzonden",
+      "title": "Wachtwoord vergeten",
+      "userNotFound": "Geen account gevonden met dit emailadres"
+    },
+    "register": {
+      "description": "Een nieuw account aanmaken",
+      "passwordRequirements": "Wachtwoord moet minstens 8 karakters bevatten.",
+      "signInWithYourNewAccount": "Log alstublieft in met uw nieuwe account",
+      "success": "Registratie succesvol",
+      "title": "Registeren",
+      "userAlreadyExists": "Deze gebruiker bestaat al"
+    },
+    "signin": {
+      "description": "Inloggen op uw account",
+      "failed": "O nee! Er ging iets niet helemaal goed.",
+      "forgotPassword": "Wachtwoord vergeten",
+      "invalidEmailOrPassword": "Ongeldig emailadres of wachtwoord.",
+      "success": "Geslaagd",
+      "title": "Inloggen",
+      "tooManyRequests": "Te veel verzoeken. Probeer over een minuutje nog een keer.",
+      "unknownError": "Onbekend inlog probleempje:",
+      "withGoogle": "Inloggen met Google",
+      "youHaveBeenSignedInSuccessfully": "U bent succesvol aangemeld."
+    }
+  },
+  "form": {
+    "labels": {
+      "confirmPassword": "Wachtwoord bevestigen",
+      "email": "Email",
+      "password": "Wachtwoord"
+    },
+    "placeholders": {
+      "email": "jan@jansen.nl",
+      "enterPassword": "Wachtwoord invoeren"
+    },
+    "validation": {
+      "emailInvalid": "Controleer alstublieft het formaat van uw email",
+      "emailRequired": "Vul alstublieft uw emailadres in",
+      "passwordMustBeStrong": "Wachtwoord moet op z'n minst een kleine letter, een hoofdletter, een getal en een speciale teken bevatten",
+      "passwordRequired": "Vul alstublieft uw wachtwoord in",
+      "passwordTooShort": "Gebruik alstublieft minimaal 8 karakters",
+      "passwordsMismatch": "Zorg ervoor dat beide wachtwoorden overeenkomen"
+    }
+  },
+  "header": {
+    "avatar": {
+      "emailCopied": "Email gekopieerd",
+      "profileSettings": "Profielinstellingen"
+    }
+  },
+  "home": {
+    "getStartedPrompt": "Log in om uw sorteeractiviteiten in de cloud te beheren.",
+    "projectSummary": "Een Next.js en Firebase starter met authenticatie, gebruikersrollen en een beheerpaneel.",
+    "welcomeBack": "Welkom terug"
+  },
+  "inputSelect": {
+    "items": {
+      "value": "waarde"
+    },
+    "noResults": "Geen {{item}} gevonden.",
+    "search": "Zoek {{item}}..."
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "title": "Navigatie"
+  },
+  "notifications": {
+    "errorSendingResetEmail": "Fout bij het verzenden van reset email",
+    "profileUpdatedSuccessfully": "Profiel succesvol bijgewerkt"
+  },
+  "page": {
+    "dashboard": {
+      "placeholder": "Dit is een voorbeeldpagina voor ingelogde gebruikers. Vervang deze door je eigen inhoud.",
+      "title": "Dashboard"
+    }
+  },
+  "profile": {
+    "changePassword": "Wachtwoord wijzigen",
+    "checkYourEmail": "Controleer je e-mail voor een link om een nieuw wachtwoord in te stellen.",
+    "error": "Fout",
+    "manageYourAccount": "Beheer je account",
+    "passwordResetEmailSent": "E-mail voor wachtwoordherstel verzonden",
+    "userProfile": "Profiel"
+  },
+  "roles": {
+    "admin": "Beheerder",
+    "user": "Gebruiker"
+  },
+  "user": {
+    "account": "Account",
+    "accountCreated": "Account aangemaakt",
+    "accountInformation": "Account informatie",
+    "displayName": "Weergavenaam",
+    "email": "Email",
+    "lastSignIn": "Laatste aanmelding",
+    "personalInformation": "Persoonlijke informatie",
+    "role": "Rol",
+    "userRole": "Gebruikersrol"
+  },
+  "users": {
+    "actions": "Acties",
+    "displayName": "Weergavenaam",
+    "editUser": "Gebruiker bewerken",
+    "email": "E-mail",
+    "loadingUsers": "Gebruikers laden...",
+    "noUsers": "Geen gebruikers gevonden",
+    "role": "Rol"
+  },
+  "register": {
+    "accountCreatedSuccessfully": "Je account is aangemaakt.",
+    "failed": "Registratie mislukt",
+    "invalidEmail": "Het e-mailadres is ongeldig.",
+    "passwordTooWeak": "Het wachtwoord is te zwak.",
+    "success": "Registratie gelukt",
+    "unknownError": "Er ging iets mis.",
+    "userAlreadyExists": "Er bestaat al een account met dit e-mailadres."
+  }
+}
